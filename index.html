@@ -71,16 +71,16 @@
     <article>
       <h3>AI-Native 研发实践</h3>
       <dl>
-        <dt>统一 Harness 技能包</dt>
-        <dd>主导建设统一 Harness 技能包，通过 CLI 分发版本化技能包，并联动 Multica 协同工作台，提高智能体执行研发任务的自动化程度。</dd>
-        <dt>研发交付自动化</dt>
-        <dd>把知识库、交付工具和质量门禁纳入研发流程。从接收 PRD 并开展 PRD 对抗，到完成代码测试并提交 PR，团队研发交付效率提升近 20%。</dd>
+        <dt>Agent Harness 建设</dt>
+        <dd>主导团队 Agent Harness 建设，整合业务/技术知识库、工程规约、可复用 skill 和质量门禁。</dd>
+        <dt>资产分发与版本治理</dt>
+        <dd>通过 CLI 实现跨项目、跨 Agent 工具的版本化分发，并支持版本锁定和一致性校验。</dd>
       </dl>
     </article>
   </div>
 </section>
 <section id="experience" class="experience-section" aria-labelledby="experience-title"><div class="section"><div class="section-heading"><h2 id="experience-title">职业经历</h2></div><div class="timeline">
-<article class="job"><div class="job-date">2023.07.03 — 至今</div><div><h3>京东集团</h3><p class="job-role">本地生活部门 C2 级架构师 P9</p><p>担任本地生活平台化架构一号位，重点主导商品与 LBS 平台化建设，参与门店与营销平台化建设。以 DDD 领域建模支撑多业态的共性能力复用与差异化扩展。</p><p>主导本地生活团队的 AI-Native 实践，建设 Harness 技能包并推动各项目使用。</p></div></article>
+<article class="job"><div class="job-date">2023.07.03 — 至今</div><div><h3>京东集团</h3><p class="job-role">本地生活部门 C2 级架构师 P9</p><p>担任本地生活平台化架构一号位，重点主导商品与 LBS 平台化建设，参与门店与营销平台化建设。以 DDD 领域建模支撑多业态的共性能力复用与差异化扩展。</p><p>主导本地生活团队的 AI-Native 研发实践，推动团队在需求评审、代码实现、测试和 PR 提交流程中复用业务/技术知识库、工程规约和交付 skill，并联动 Multica 协同工作台。</p></div></article>
 <article class="job"><div class="job-date">2013.12 — 2023.07</div><div><h3>蚂蚁金服 <span>支付宝事业群</span></h3><p class="job-role">高级技术专家 P8</p><p>从零建设 LBS 平台，负责 GIS-SDK、空间服务与位置数据能力，支撑支付宝、口碑、国际、网商等业务。</p><p>负责支付宝码平台建设，支撑扫一扫、付款码，并推进分享与终端设备等产品的平台化。</p><p>负责收钱码、当面付等亿级产品的数字化升级与支付成功率优化，搭建线下支付体验洞察平台，以数据分析支持产品优化与业务增长。</p></div></article>
 <article class="job"><div class="job-date">2012.10 — 2013.12</div><div><h3>图吧科技 <span>MapBar</span></h3><p class="job-role">部门技术副经理</p><p>负责地理服务 API 建设，包括地理编码、逆地理编码、POI 搜索和公交搜索等服务。</p></div></article>
 <article class="job"><div class="job-date">2009.10 — 2012.10</div><div><h3>易智瑞 <span>EsriChina</span></h3><p class="job-role">地图研发工程师</p><p>负责中文地理编码服务及 ArcGIS 军标插件开发。</p></div></article>
@@ -105,14 +105,14 @@
 </article>
 <article id="ai-native" class="project">
 <div class="project-meta"><span>京东集团 · 研发基础设施建设</span><span>AI-Native / 工程治理</span></div>
-<h3>AI-Native 研发实践</h3>
-<p class="project-scope"><strong>团队研发交付效率提升近 20%。</strong> 统计范围从接收 PRD 并开展 PRD 对抗，到完成代码测试并提交 PR。</p>
+<h3>Agent Harness 与 AI-Native 研发基础设施</h3>
+<p class="project-scope">推动 Harness 能力融入团队交付流程，从 PRD 对抗评审到代码测试和 PR 提交，<strong>团队研发交付效率提升近 20%</strong>。</p>
 <details>
-<summary>查看研发流程与工程治理设计</summary>
-<div class="project-context"><div><h4>业务目标与挑战</h4><p>将 AI 协作贯穿需求规划、设计、构建、验证、部署和运维反馈，使研发知识与技能可复用、工程约束可执行，同时兼顾团队标准与项目差异。</p></div><div><h4>我的职责</h4><p>主导本地生活研发团队的 AI-Native 实践，负责统一 Harness 技能包的设计、分发，以及项目接入后的使用和治理。</p></div></div>
-<h4 class="architecture-heading">关键架构设计</h4>
-<div class="project-columns"><div><h4>统一入口与能力资产</h4><p>将团队知识库、交付工具与工程规约组织为可复用技能，通过统一 Agent 入口供各项目在规划、开发和交付中调用。</p></div><div><h4>资产分发与版本治理</h4><p>设计 Hub 权威源与 CLI 分发机制，支持版本化、锁定、校验及回滚；通过受管区块分离团队标准与项目扩展，减少规范漂移。</p></div><div><h4>质量门禁与反馈机制</h4><p>设计 Agent Hooks、本地提交与 CI 三级门禁，将工程约束转化为检查；规划资产采用、版本覆盖、技能使用及质量指标，支持持续改进。</p></div></div>
-<p class="result"><strong>落地成果</strong>通过 CLI 分发版本化技能包，并联动 Multica 协同工作台，让智能体复用团队技能、自动执行更多研发任务。</p>
+<summary>查看知识沉淀与 CLI 分发</summary>
+<div class="project-context">
+<div><h4>知识与技能沉淀</h4><p>将业务/技术知识库、工程规约接入统一 Agent 入口，沉淀需求意图提炼、工程规范应用、项目知识提取三类 skill，配套需求、规格、实施计划、评审和复盘模板。</p></div>
+<div><h4>CLI 分发与版本治理</h4><p>支持面向 Claude Code、ZCode、Codex 按需安装和升级 skill。通过版本锁定和内容校验发现资产缺失或变更，保留各项目的本地约定。</p></div>
+</div>
 </details>
 </article>
 <article id="payments" class="project">
