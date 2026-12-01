@@ -1,3 +1,9 @@
+#projects.content-section {
+  --ink: var(--text);
+  --tint: var(--background);
+  --radius: .65rem;
+}
+
 .project {
   padding: clamp(1rem, 3vw, 2rem);
   background: var(--surface);
@@ -31,6 +37,7 @@
   font-weight: 650;
   color: var(--accent);
   list-style: none;
+  cursor: pointer;
 }
 .project summary::-webkit-details-marker { display: none; }
 .project summary::after {
@@ -51,7 +58,7 @@
 .project-context { grid-template-columns: minmax(0, 1.35fr) minmax(0, 1fr); }
 .project-columns { grid-template-columns: repeat(3, minmax(0, 1fr)); }
 .project-context > div, .project-columns > div { border-top: 1px solid var(--line); padding-top: .65rem; }
-.project h4 { font-size: 1rem; margin-bottom: .4rem; }
+.project h4 { font-size: 1rem; margin: 0 0 .4rem; }
 .project .architecture-heading { margin: 1.3rem 0 .6rem; }
 .result, .project-phases { margin-top: 1rem; background: var(--tint); border-radius: .4rem; padding: .85rem 1rem; }
 .result strong { color: var(--ink); margin-right: .65rem; }
@@ -71,6 +78,7 @@
   .project-context, .project-columns, .lbs-architecture { grid-template-columns: 1fr; }
 }
 @media print {
+  #projects.content-section { --surface: var(--background); }
   .project { padding: 9pt; border-color: var(--line); }
   .project:target { outline: 0; }
   .project details { margin-top: 6pt; }

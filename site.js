@@ -40,12 +40,12 @@ if (document.querySelector(".home-main")) {
     ["#contact", "./about/#contact"],
     ["#contact-title", "./about/#contact"],
     ["#print", "./about/#resume"],
-    ["#projects", "./projects/"],
-    ["#projects-title", "./projects/"],
-    ["#commerce", "./projects/"],
-    ["#ai-native", "./projects/"],
-    ["#payments", "./projects/"],
-    ["#lbs", "./projects/"]
+    ["#projects", "./about/#projects"],
+    ["#projects-title", "./about/#projects"],
+    ["#commerce", "./about/#commerce"],
+    ["#ai-native", "./about/#ai-native"],
+    ["#payments", "./about/#payments"],
+    ["#lbs", "./about/#lbs"]
   ]);
 
   function followFormerResumeLink() {
