@@ -83,12 +83,23 @@ img { display: block; max-width: 100%; }
   position: relative;
   isolation: isolate;
   display: grid;
+  grid-template-columns: minmax(0, 1fr) auto;
   align-items: center;
+  gap: clamp(1.5rem, 4vw, 4rem);
   min-height: 21rem;
   padding-block: clamp(2.9rem, 7vw, 5.3rem);
 }
 
 .hero-copy { max-width: 34rem; }
+.profile-avatar {
+  height: auto;
+  aspect-ratio: 1;
+  object-fit: cover;
+  border: 3px solid var(--line);
+  border-radius: 50%;
+  background: #e9dfcc;
+}
+.hero-avatar { width: clamp(10rem, 22vw, 16rem); }
 .hero h1 {
   font-size: clamp(2.2rem, 1.3rem + 3vw, 3.8rem);
   font-weight: 780;
@@ -185,6 +196,9 @@ button.button { background: transparent; color: var(--accent); cursor: pointer; 
 .page-intro { margin-bottom: 2.25rem; }
 .page-intro h1 { font-size: clamp(2.35rem, 6vw, 4rem); letter-spacing: -0.05em; }
 .page-intro p { margin-top: 0.65rem; color: var(--muted); font-size: 1.12rem; }
+.profile-intro { display: flex; align-items: center; gap: 1.75rem; }
+.profile-intro > div { max-width: 50rem; }
+.about-avatar { flex: none; width: 9rem; }
 .empty-state, .content-section { max-width: 50rem; }
 .empty-state { padding-block: 1rem; border-block: 1px solid var(--line); color: var(--muted); }
 .empty-state .button[aria-disabled="true"] { color: inherit; border-color: var(--line); }
@@ -225,7 +239,8 @@ button.button { background: transparent; color: var(--accent); cursor: pointer; 
   }
   .menu-toggle[aria-expanded="false"] + .site-nav { display: none; }
   .menu-toggle + .site-nav { padding-bottom: 0.5rem; }
-  .hero { min-height: auto; }
+  .hero { min-height: auto; grid-template-columns: 1fr; }
+  .hero-avatar { grid-row: 1; width: 8rem; }
   .hero-art { width: 76%; opacity: 0.36; }
   .hero-art::after {
     background:
@@ -234,6 +249,8 @@ button.button { background: transparent; color: var(--accent); cursor: pointer; 
   }
   .secondary-links { grid-template-columns: 1fr; gap: 0; }
   .secondary-links a + a { border-top: 1px solid var(--line); }
+  .profile-intro { flex-direction: column; align-items: flex-start; gap: 1.25rem; }
+  .about-avatar { width: 7rem; }
 }
 
 @media print {
