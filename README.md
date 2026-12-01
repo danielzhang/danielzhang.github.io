@@ -1,16 +1,26 @@
-# 张德品 · 个人简历
+# DanielZhang
 
-简约科技风的个人简历网站，使用纯 HTML、CSS 和 JavaScript 构建。
+个人网站，包含 Blog、Projects、Talks、Sponsors 和关于我。使用静态 HTML、CSS 和 JavaScript，无需安装依赖或构建。
 
 ## 本地预览
 
-直接打开 `index.html`，或运行：
+在仓库根目录运行：
 
 ```bash
 python3 -m http.server 8000
 ```
 
 然后访问 `http://localhost:8000`。
+
+## 补充内容
+
+| 栏目 | 编辑位置 |
+| --- | --- |
+| Blog | 在 `blog/` 新增文章 HTML，在 `blog/index.html` 添加文章链接。首页文章入口可在根目录的 `index.html` 更新为精选列表 |
+| Projects | 在 `projects/index.html` 用项目列表替换空状态。要在首页展示项目，可更新根目录的 `index.html` |
+| Talks | 在 `talks/index.html` 添加分享标题、日期及讲稿或视频链接 |
+| Sponsors | 在 `sponsors/index.html` 给「在爱发电上支持我」添加 `href`，并移除 `role`、`aria-disabled`、`aria-describedby` 和待补充提示 |
+| 关于我 | 在 `about/index.html` 更新个人简介、职业经历和简历链接 |
 
 ## 部署
 
