@@ -4,44 +4,139 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0d1724">
-  <meta name="description" content="了解 DanielZhang 的平台架构、GIS 与 AI 工程实践。">
+  <meta name="description" content="我是 DanielZhang。从 GIS 和平台架构到 AI-Native 研发，我在探索组织如何转型、工程师与 Agent 如何分工，也希望结识同行一起实践。">
   <title>关于我 | DanielZhang</title>
-  <link rel="stylesheet" href="../site.css">
   <script src="../site.js" defer></script>
+  <style>
+    :root {color-scheme:dark; --bg:#0d1724; --text:#eff5fa; --soft:#b7c6d3; --accent:#81e2f1; --rule:#304453;}
+    * {box-sizing:border-box}
+    body {margin:0; background:var(--bg); color:var(--text); font:16px/1.7 system-ui,"PingFang SC","Microsoft YaHei",sans-serif}
+    h1,h2,h3,p,blockquote {margin:0}
+    a {color:var(--accent); text-underline-offset:4px}
+    a:hover {color:white}
+    a:focus-visible {outline:2px solid var(--accent);outline-offset:4px}
+    .skip-link {position:absolute;top:0;left:1rem;transform:translateY(-110%);padding:.5rem 1rem;background:var(--bg);z-index:2}
+    .skip-link:focus {transform:none}
+    .shell {width:min(100% - 48px,1000px);margin-inline:auto}
+    header, footer {border-block-end:1px solid var(--rule)}
+    .bar {min-height:64px;display:flex;align-items:center;justify-content:space-between;gap:12px}
+    .brand {font-weight:730;letter-spacing:-.045em;color:var(--text);text-decoration:none;font-size:20px}
+    nav {display:flex;flex-wrap:wrap;gap:clamp(10px,2.4vw,30px)}
+    nav a {font-size:15px;color:var(--soft);text-decoration:none}
+    nav a[aria-current] {color:var(--accent);border-bottom:1px solid var(--accent)}
+    .intro {display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:center;gap:34px;padding:clamp(36px,5vw,65px) 0}
+    h1 {font-size:clamp(35px,5.5vw,60px);line-height:1.12;letter-spacing:-.055em}
+    .bio {color:var(--soft);margin-top:20px;font-size:18px;max-width:34em}
+    .question {font-family:"Songti SC","STSong",serif;font-size:clamp(22px,2.4vw,29px);font-weight:550;line-height:1.55;margin:17px 0 22px;max-width:23em}
+    .button {display:inline-block;background:var(--accent);color:#0d2431;border-radius:6px;padding:8px 17px;font-weight:650;text-decoration:none}
+    .button:hover {background:#b1eff8;color:#0d2431}
+    .signature {display:block;width:min(100%,440px);height:auto}
+    @media(max-width:680px){.signature {width:min(100%,300px)}}
+    .portrait {margin:0;min-height:275px;display:grid;place-items:center;isolation:isolate;position:relative}
+    .portrait::before {content:"";position:absolute;inset:-5% -3%;background:url("../assets/hero-topography.webp") center / cover;opacity:.44;mask-image:radial-gradient(ellipse,black 25%,transparent 72%);z-index:-1}
+    .portrait img {width:clamp(150px,19vw,218px);height:auto;border-radius:50%;border:1px solid #607583}
+    .section {border-top:1px solid var(--rule);padding:32px 0 36px}
+    .section h2 {font-size:clamp(22px,2.75vw,30px);line-height:1.35;letter-spacing:-.035em}
+    .practice {display:grid;grid-template-columns:1fr 2.4fr;gap:32px}
+    .practice p {color:var(--soft);margin-bottom:12px}
+    .practice p strong {color:var(--text);font-weight:620}
+    .practice a {display:inline-block;margin-top:3px}
+    .path {list-style:none;padding:0;margin:25px 0 0;display:grid;grid-template-columns:repeat(3,1fr)}
+    .path li {position:relative;border-top:1px solid #40606d;padding:18px 22px 0 0}
+    .path li::before {content:"";position:absolute;top:-4px;left:0;width:7px;height:7px;background:var(--accent);border-radius:50%}
+    .path h3 {font-size:18px;margin-bottom:3px}
+    .path p {color:var(--soft)}
+    footer {border-top:1px solid var(--rule);border-bottom:none}
+    footer small {color:var(--soft);font-size:14px}
+    @media(max-width:680px){
+      .shell {width:calc(100% - 36px)}
+      header .bar {flex-wrap:wrap;justify-content:flex-start;gap:3px 18px;padding:10px 0}
+      nav {gap:13px}
+      nav a {font-size:14px}
+      .intro {grid-template-columns:1fr auto;gap:0 12px;padding:29px 0 31px}
+      .intro-copy {display:contents}
+      h1 {grid-column:1;grid-row:1;font-size:clamp(27px,7.4vw,43px)}
+      .portrait {grid-column:2;grid-row:1;min-height:0}
+      .portrait img {width:64px}
+      .bio,.question,.actions {grid-column:1/-1}
+      .bio {margin-top:16px;font-size:16px}
+      .question {margin:14px 0 18px}
+      .practice {display:block}
+      .section {padding:24px 0}
+      .practice h2 {margin-bottom:14px}
+      .path {display:block;margin:16px 0 0 4px}
+      .path li {border:0;border-left:1px solid #40606d;padding:0 0 16px 17px}
+      .path li:last-child {padding-bottom:0}
+      .path li::before {left:-4px;top:10px}
+    }
+  </style>
 </head>
 <body>
   <a class="skip-link" href="#main">跳到正文</a>
-  <header class="site-header">
-    <div class="shell header-inner">
-      <a class="brand" href="../">DanielZhang</a>
-      <nav class="site-nav" aria-label="主导航">
-        <a href="../blog/">Blog</a>
-        <a href="../projects/">Projects</a>
-        <a href="../talks/">Talks</a>
-        <a href="../sponsors/">Sponsors</a>
-        <a href="../about/" aria-current="page">关于我</a>
-      </nav>
-    </div>
-  </header>
-
-  <main class="shell page-main" id="main" tabindex="-1">
-    <div class="page-intro profile-intro">
-      <img class="profile-avatar about-avatar" src="../assets/daniel-avatar-02.jpg" alt="DanielZhang 的插画头像" width="640" height="640" decoding="async">
-      <div>
-        <h1>关于我</h1>
-        <p>我是 DanielZhang，从 GIS 和位置服务起步，主导过某支付公司的码平台数字化升级，负责过某电商本地生活平台化架构。目前在与团队推动 AI-Native 研发，探索人机协作的新组织模式。</p>
-        <div class="resume-links">
-          <a class="button button-primary" id="full-resume" href="../resume/">查看完整简历</a>
-        </div>
+  <header><div class="shell bar">
+    <a class="brand" href="../">DanielZhang</a>
+    <nav aria-label="主导航">
+      <a href="../blog/">Blog</a><a href="../projects/">Projects</a><a href="../talks/">Talks</a><a href="../sponsors/">Sponsors</a><a href="#about" aria-current="page">关于我</a>
+    </nav>
+  </div></header>
+  <main class="shell" id="main" tabindex="-1">
+    <section id="about" class="intro" aria-labelledby="name">
+      <div class="intro-copy">
+        <h1 id="name" aria-label="DanielZhang">
+          <svg xmlns="http://www.w3.org/2000/svg" class="signature" viewBox="0 0 518 126" aria-hidden="true">
+            <g transform="translate(19 2) skewX(-11)" fill="none" stroke="#eff5fa" stroke-width="6.3" stroke-linecap="round" stroke-linejoin="round">
+              <!-- D -->
+              <path d="M3 29 C14 14 47 9 62 25 C81 47 54 78 22 78 L12 78 M25 23 C21 42 17 62 13 79"/>
+              <!-- a, n, i, e, l -->
+              <path d="M106 52 C94 40 76 52 75 69 C74 85 94 81 105 52 L101 71 Q99 86 112 75"/>
+              <path d="M118 51 L113 78 C125 58 134 45 143 50 C152 57 133 84 151 75"/>
+              <path d="M163 51 L159 70 Q156 84 171 75"/>
+              <path d="M175 68 C200 65 201 47 190 49 C177 51 168 71 179 78 Q190 85 207 71"/>
+              <path d="M205 72 C219 59 234 32 232 22 C229 10 213 43 208 65 Q204 87 223 74"/>
+              <!-- Z, h, a, n, g -->
+              <path stroke-width="7.2" d="M228 32 C243 20 272 24 293 19 C276 36 254 58 239 78 C258 73 274 73 289 76"/>
+              <path d="M296 78 C300 56 314 11 319 18 C324 27 307 52 300 65 C312 48 326 42 329 53 C332 63 318 81 332 77"/>
+              <path d="M372 52 C360 40 342 52 341 69 C340 85 360 81 371 52 L367 71 Q365 86 378 75"/>
+              <path d="M384 51 L379 78 C391 58 400 45 409 50 C418 57 399 84 417 75"/>
+              <path d="M458 52 C446 40 428 52 427 69 C426 83 446 82 458 51 L451 83 C445 107 433 116 428 108 C421 98 445 87 460 82 Q477 76 489 65"/>
+            </g>
+            <g transform="translate(19 2) skewX(-11)" fill="#81e2f1">
+              <circle cx="166" cy="35" r="4.8"/>
+              <path d="M232 91 Q265 85 300 87 Q271 89 230 95 Z"/>
+            </g>
+          </svg>
+        </h1>
+        <p class="bio">我是 DanielZhang，从 GIS 和位置服务起步，后来做过支付和本地生活平台。现在，我和团队一起探索组织如何走向 AI-Native。</p>
+        <p class="question">当 AI 成为团队的一员，我们该怎样重新分工？</p>
+        <div class="actions"><a class="button" id="full-resume" href="../resume/">查看完整简历</a></div>
       </div>
-    </div>
+      <div class="portrait"><img src="../assets/daniel-avatar-02.jpg" width="640" height="640" alt="DanielZhang 的插画头像"></div>
+    </section>
+    <section class="section practice" aria-labelledby="now">
+      <h2 id="now">我正在探索的事</h2>
+      <div>
+        <p>我在团队里主导 Agent Harness 建设，把业务知识和工程规范接入 Agent，让它参与需求评审、开发和测试。研发是我观察组织变化的起点。</p>
+        <p>拿需求评审来说，如果 Agent 发现一条新需求和已有规则冲突，谁来判断该改需求，还是该改规则？我想从这样的具体分歧入手，看看哪些判断要由人负责，哪些协作方式值得重新设计。</p>
+        <a href="../resume/#ai-native">查看 AI-Native 研发实践</a>
+      </div>
+    </section>
+    <section class="section" aria-labelledby="path">
+      <h2 id="path">我从哪里来</h2>
+      <ol class="path">
+        <li><h3>GIS 与位置服务</h3><p>从零建设 LBS 平台，让地图和空间计算能力支撑多个业务。</p></li>
+        <li><h3>支付与本地生活</h3><p>主导码平台数字化升级和本地生活商品平台建设。</p></li>
+        <li><h3>AI-Native 研发</h3><p>把 Agent 引入团队交付流程，探索工程师与 Agent 的分工。</p></li>
+      </ol>
+    </section>
+    <section class="section practice" aria-labelledby="together">
+      <h2 id="together">一起试一件事</h2>
+      <div>
+        <p>如果你也在探索 AI 会怎样改变团队，我很想认识你。尤其想听听那些和我的经验不一样的尝试：你们从哪里开始，哪一步比预想中难，又因为什么改了主意？</p>
+        <p>我们可以带上各自的案例，聊聊分歧，再挑一个都在意的问题，一起做个小实验。</p>
+        <a href="mailto:56098148@qq.com">给我写封邮件</a>
+      </div>
+    </section>
   </main>
-
-  <footer class="site-footer">
-    <div class="shell footer-inner">
-      <a class="brand" href="../">DanielZhang</a>
-      <a href="../resume/#contact">联系我</a>
-    </div>
-  </footer>
+  <footer><div class="shell bar"><small>DanielZhang</small><a href="../resume/#contact">联系我</a></div></footer>
 </body>
 </html>
