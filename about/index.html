@@ -27,9 +27,7 @@
     .intro {display:grid;grid-template-columns:minmax(0,1.6fr) minmax(0,1fr);align-items:center;gap:34px;padding:clamp(36px,5vw,65px) 0}
     h1 {font-size:clamp(35px,5.5vw,60px);line-height:1.12;letter-spacing:-.055em}
     .bio {color:var(--soft);margin-top:20px;font-size:18px;max-width:34em}
-    .question {font-family:"Songti SC","STSong",serif;font-size:clamp(22px,2.4vw,29px);font-weight:550;line-height:1.55;margin:17px 0 22px;max-width:23em}
-    .button {display:inline-block;background:var(--accent);color:#0d2431;border-radius:6px;padding:8px 17px;font-weight:650;text-decoration:none}
-    .button:hover {background:#b1eff8;color:#0d2431}
+    .question {font-family:"Songti SC","STSong",serif;font-size:clamp(22px,2.4vw,29px);font-weight:550;line-height:1.55;margin-top:17px;max-width:23em}
     .signature {display:block;width:min(100%,440px);height:auto}
     @media(max-width:680px){.signature {width:min(100%,300px)}}
     .portrait {margin:0;min-height:275px;display:grid;place-items:center;isolation:isolate;position:relative}
@@ -58,9 +56,9 @@
       h1 {grid-column:1;grid-row:1;font-size:clamp(27px,7.4vw,43px)}
       .portrait {grid-column:2;grid-row:1;min-height:0}
       .portrait img {width:64px}
-      .bio,.question,.actions {grid-column:1/-1}
+      .bio,.question {grid-column:1/-1}
       .bio {margin-top:16px;font-size:16px}
-      .question {margin:14px 0 18px}
+      .question {margin-top:14px}
       .practice {display:block}
       .section {padding:24px 0}
       .practice h2 {margin-bottom:14px}
@@ -79,7 +77,7 @@
       <a href="../blog/">Blog</a><a href="../projects/">Projects</a><a href="../talks/">Talks</a><a href="../sponsors/">Sponsors</a><a href="#about" aria-current="page">关于我</a>
     </nav>
   </div></header>
-  <main class="shell" id="main" tabindex="-1">
+  <main class="shell" id="main" tabindex="-1" data-resume-url="../resume/">
     <section id="about" class="intro" aria-labelledby="name">
       <div class="intro-copy">
         <h1 id="name" aria-label="DanielZhang">
@@ -107,8 +105,7 @@
           </svg>
         </h1>
         <p class="bio">我是 DanielZhang，从 GIS 和位置服务起步，后来做过支付和本地生活平台。现在，我和团队一起探索组织如何走向 AI-Native。</p>
-        <p class="question">当 AI 成为团队的一员，我们该怎样重新分工？</p>
-        <div class="actions"><a class="button" id="full-resume" href="../resume/">查看完整简历</a></div>
+        <p class="question">组织如何走向 AI-Native，我们又该如何重新分工、培养新的技能？</p>
       </div>
       <div class="portrait"><img src="../assets/daniel-avatar-02.jpg" width="640" height="640" alt="DanielZhang 的插画头像"></div>
     </section>

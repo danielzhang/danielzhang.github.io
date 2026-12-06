@@ -27,9 +27,9 @@ if (navigation) {
   });
 }
 
-const fullResume = document.getElementById("full-resume");
-if (fullResume || document.querySelector(".home-main")) {
-  const resumeUrl = fullResume ? fullResume.href : new URL("./resume/", document.baseURI);
+const aboutResumeUrl = document.querySelector("[data-resume-url]")?.dataset.resumeUrl;
+if (aboutResumeUrl || document.querySelector(".home-main")) {
+  const resumeUrl = new URL(aboutResumeUrl || "./resume/", document.baseURI);
   const resumeSections = new Set([
     "resume", "expertise", "experience", "projects", "education", "contact",
     "commerce", "ai-native", "payments", "lbs"
@@ -38,7 +38,7 @@ if (fullResume || document.querySelector(".home-main")) {
 
   function followFormerResumeLink() {
     const id = window.location.hash.slice(1);
-    if (!fullResume && id === "intro-title") {
+    if (!aboutResumeUrl && id === "intro-title") {
       window.location.replace(new URL("./about/", document.baseURI));
       return;
     }
