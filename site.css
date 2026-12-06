@@ -208,6 +208,25 @@ button.button { background: transparent; color: var(--accent); cursor: pointer; 
 .content-section p { color: var(--muted); }
 .content-section ul { margin-block: 0.65rem; padding-inline-start: 1.3rem; }
 .content-section li + li { margin-top: 0.4rem; }
+.skills-overview { width: 100%; border-collapse: collapse; text-align: start; }
+.skills-overview th, .skills-overview td {
+  padding: .65rem .8rem .65rem 0;
+  border-bottom: 1px solid var(--line);
+  text-align: start;
+  vertical-align: top;
+}
+.skills-overview thead th { font-size: .9rem; color: var(--muted); }
+.skills-overview tbody th { width: 22%; }
+.skills-overview td:last-child { width: 29%; padding-right: 0; }
+.skills-overview strong { white-space: nowrap; }
+.skills-overview tr { break-inside: avoid; }
+
+@media screen and (max-width: 44rem) {
+  .skills-overview thead { position: absolute; clip-path: inset(50%); width: 1px; height: 1px; overflow: hidden; }
+  .skills-overview, .skills-overview tbody { display: block; }
+  .skills-overview tbody tr { display: grid; gap: .25rem; padding: .75rem 0; border-bottom: 1px solid var(--line); }
+  .skills-overview tbody th, .skills-overview td, .skills-overview td:last-child { width: auto; padding: 0; border: 0; }
+}
 .resume-links { margin-block: 0.65rem; }
 .resume-timeline { display: grid; gap: 1.45rem; margin-top: 1.2rem; }
 .resume-timeline h3 { margin-bottom: 0.25rem; font-size: 1.08rem; }
