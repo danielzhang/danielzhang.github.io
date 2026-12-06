@@ -20,7 +20,8 @@ python3 -m http.server 8000
 | Projects | 在 `projects/index.html` 用项目列表替换空状态。要在首页展示项目，可更新根目录的 `index.html` |
 | Talks | 在 `talks/index.html` 添加分享标题、日期及讲稿或视频链接 |
 | Sponsors | 在 `sponsors/index.html` 给「在爱发电上支持我」添加 `href`，并移除 `role`、`aria-disabled`、`aria-describedby` 和待补充提示 |
-| 关于我 | 在 `about/index.html` 更新个人简介、职业经历和简历链接 |
+| 关于我 | 在 `about/index.html` 更新个人简介和简历入口 |
+| 个人简历 | 在 `resume/index.html` 更新职业经历、重点项目和联系方式 |
 
 ## 部署
 

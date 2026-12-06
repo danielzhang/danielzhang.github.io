@@ -27,31 +27,27 @@ if (navigation) {
   });
 }
 
-if (document.querySelector(".home-main")) {
-  const formerResumeLinks = new Map([
-    ["#intro-title", "./about/"],
-    ["#domains-label", "./about/#expertise"],
-    ["#expertise", "./about/#expertise"],
-    ["#skills-title", "./about/#expertise"],
-    ["#experience", "./about/#experience"],
-    ["#experience-title", "./about/#experience"],
-    ["#education", "./about/#education"],
-    ["#education-title", "./about/#education"],
-    ["#contact", "./about/#contact"],
-    ["#contact-title", "./about/#contact"],
-    ["#print", "./about/#resume"],
-    ["#projects", "./about/#projects"],
-    ["#projects-title", "./about/#projects"],
-    ["#commerce", "./about/#commerce"],
-    ["#ai-native", "./about/#ai-native"],
-    ["#payments", "./about/#payments"],
-    ["#lbs", "./about/#lbs"]
+const fullResume = document.getElementById("full-resume");
+if (fullResume || document.querySelector(".home-main")) {
+  const resumeUrl = fullResume ? fullResume.href : new URL("./resume/", document.baseURI);
+  const resumeSections = new Set([
+    "resume", "expertise", "experience", "projects", "education", "contact",
+    "commerce", "ai-native", "payments", "lbs"
   ]);
+  const oldSkillLinks = new Set(["domains-label", "skills-title"]);
 
   function followFormerResumeLink() {
-    const destination = formerResumeLinks.get(window.location.hash);
-    if (destination) {
-      window.location.replace(new URL(destination, document.baseURI));
+    const id = window.location.hash.slice(1);
+    if (!fullResume && id === "intro-title") {
+      window.location.replace(new URL("./about/", document.baseURI));
+      return;
+    }
+    const section = id.replace(/-title$/, "");
+    const target = oldSkillLinks.has(id) ? "expertise" : id === "print" ? "resume" : section;
+    if (resumeSections.has(target) && !document.getElementById(id)) {
+      const destination = new URL(resumeUrl);
+      destination.hash = target;
+      window.location.replace(destination);
     }
   }
 
