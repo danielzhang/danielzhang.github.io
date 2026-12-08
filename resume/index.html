@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0d1724">
-  <meta name="description" content="了解 DanielZhang 的平台架构、GIS 与 AI 工程实践，查看职业经历和个人简历。">
+  <meta name="description" content="DanielZhang 的 AI 应用研发与架构简历，涵盖京东开店与商品拓供 Agent、Agent Harness 和本地生活平台架构。">
   <title>个人简历 | DanielZhang</title>
   <link rel="stylesheet" href="../site.css">
   <link rel="stylesheet" href="../projects.css">
@@ -31,10 +31,10 @@
       <img class="profile-avatar about-avatar" src="../assets/daniel-avatar-02.jpg" alt="DanielZhang 的插画头像" width="640" height="640" decoding="async">
       <div>
         <h1 id="resume-title">个人简历</h1>
-        <p><strong>求职方向｜AI-Native 研发平台负责人</strong></p>
-        <p>我是 DanielZhang，目前主导团队的 Agent Harness 建设，将业务知识和工程规范接入 AI Agent，用于需求评审、开发和测试。我曾从零建设日调用量达百亿级的位置服务平台，也主导过本地生活商品平台建设。下一步，我希望把这份平台架构经验用在 AI-Native 研发上，建设多个团队可以共用的研发平台，推动工程师与 Agent 在交付中形成新的分工。</p>
+        <p><strong>求职方向｜AI 应用研发与架构</strong></p>
+        <p>我是 DanielZhang，京东本地生活架构师。我参与开店与商品拓供 Agent 的研发与架构设计，让 Agent 从门店截图提取信息，调用平台 API 建店、建品。我也主导团队 Agent Harness 建设，把业务知识和工程规范接入需求评审、开发和测试。此前主导过本地生活商品平台建设，并从零建设了日调用量达百亿级的位置服务平台。</p>
         <div class="resume-links" id="resume">
-          <a class="button" href="#projects">重点项目</a>
+          <a class="button" href="#ai-projects">AI 项目经历</a>
           <button class="button" id="print" type="button" hidden>打印 / 存为 PDF</button>
         </div>
       </div>
@@ -52,6 +52,16 @@
         </thead>
         <tbody>
           <tr>
+            <th scope="row"><a href="#store-agent">业务 Agent 研发</a></th>
+            <td>将截图识别结果作为工具调用的输入，复用门店和商品 API 完成开店与发品</td>
+            <td>较 BD 人工拓供耗时<strong>缩短约 40%</strong></td>
+          </tr>
+          <tr>
+            <th scope="row"><a href="#ai-native">AI-Native 研发</a></th>
+            <td>主导团队 Agent Harness 建设，将 Agent 接入需求评审、开发和测试</td>
+            <td>团队研发交付效率提升<strong>近 20%</strong></td>
+          </tr>
+          <tr>
             <th scope="row"><a href="#commerce">业务平台架构</a></th>
             <td>主导本地生活商品平台建设，统一实物与服务商品模型</td>
             <td>发品成功率 <strong>76% → 98%+</strong></td>
@@ -61,13 +71,36 @@
             <td>从零建设 LBS 平台，将空间计算和位置数据做成可复用服务</td>
             <td>面向消费者的 LBS 服务日调用达<strong>百亿级</strong></td>
           </tr>
-          <tr>
-            <th scope="row"><a href="#ai-native">AI-Native 研发</a></th>
-            <td>主导团队 Agent Harness 建设，将 Agent 接入需求评审、开发和测试</td>
-            <td>团队研发交付效率提升<strong>近 20%</strong></td>
-          </tr>
         </tbody>
       </table>
+    </section>
+
+    <section class="content-section" id="ai-projects" aria-labelledby="ai-projects-title">
+      <h2 id="ai-projects-title">AI 项目经历</h2>
+      <article id="store-agent" class="project featured">
+        <div class="project-meta"><span>京东集团 · 本地生活</span><span>业务 Agent / 平台 API 集成</span></div>
+        <h3>AI 开店与商品拓供 Agent</h3>
+        <p class="project-scope">参与拓供 Agent 的研发与架构设计，将 App 门店详情截图转为门店和商品记录。与业务拓展人员（BD）人工拓供相比，<strong>拓供耗时缩短约 40%</strong>。</p>
+        <details>
+          <summary>查看从截图到建店、建品的流程</summary>
+          <div class="project-context">
+            <div><h4>识别门店与商品信息</h4><p>串联截图上传与图片识别，从门店详情图中提取门店和商品信息，作为后续工具调用的输入。</p></div>
+            <div><h4>调用业务系统</h4><p>Agent 通过工具调用复用门店平台和商品平台已有的 API，分别创建门店与商品，完成业务数据写入。</p></div>
+          </div>
+        </details>
+      </article>
+      <article id="ai-native" class="project">
+        <div class="project-meta"><span>京东集团 · 研发基础设施建设</span><span>AI-Native / 工程治理</span></div>
+        <h3>Agent Harness 与 AI-Native 研发基础设施</h3>
+        <p class="project-scope">主导团队 Agent Harness 建设，将知识库、工程规范和可复用技能接入 Agent，用于需求评审、代码测试和 PR 提交。<strong>团队研发交付效率提升近 20%</strong>。</p>
+        <details>
+          <summary>查看知识沉淀与 CLI 分发</summary>
+          <div class="project-context">
+            <div><h4>知识与技能沉淀</h4><p>将业务/技术知识库、工程规约接入统一 Agent 入口，沉淀需求意图提炼、工程规范应用、项目知识提取三类 skill，配套需求、规格、实施计划、评审和复盘模板。</p></div>
+            <div><h4>CLI 分发与版本治理</h4><p>支持面向 Claude Code、ZCode、Codex 按需安装和升级 skill。通过版本锁定和内容校验发现资产缺失或变更，保留各项目的本地约定。</p></div>
+          </div>
+        </details>
+      </article>
     </section>
 
     <section class="content-section" id="experience" aria-labelledby="experience-title">
@@ -76,6 +109,7 @@
         <article>
           <h3>京东集团</h3>
           <p>2023.07.03 — 至今 · 本地生活部门 C2 级架构师 P9</p>
+          <p>参与京东本地生活拓供 Agent 的研发与架构设计，负责将图片识别和平台 API 接入建店、建品流程。</p>
           <p>担任本地生活平台化架构一号位，主导商品与 LBS 平台化建设，参与门店与营销平台化建设。以领域驱动设计支撑多业态的共性能力复用与差异化扩展。</p>
           <p>主导团队的 AI-Native 研发实践，在需求评审、代码实现、测试和提交 PR 的过程中复用知识库、工程规约和交付技能，并联动 Multica 协同工作台。</p>
         </article>
@@ -104,7 +138,7 @@
     </section>
 
     <section class="content-section" id="projects" aria-labelledby="projects-title">
-      <h2 id="projects-title">重点项目实践</h2>
+      <h2 id="projects-title">平台架构项目</h2>
       <article id="commerce" class="project featured">
         <div class="project-meta"><span>京东集团 · 本地生活平台化架构一号位</span><span>平台架构 / DDD</span></div>
         <h3>本地生活平台架构与建设</h3>
@@ -122,18 +156,6 @@
             <div><h4>架构分层与应用精简</h4><p>按 BFF → Center → Base 分层，明确应用编排、核心业务服务和基础能力的职责，精简应用层。</p></div>
           </div>
           <p class="result"><strong>营销与交易</strong>参与营销平台化建设，营销模型支持网格级和城市级配置，创建促销活动和优惠券的耗时从<b>小时级</b>缩短至<b>分钟级</b>。商品、营销与订单的协作边界支持多业态交易链路改造。</p>
-        </details>
-      </article>
-      <article id="ai-native" class="project">
-        <div class="project-meta"><span>京东集团 · 研发基础设施建设</span><span>AI-Native / 工程治理</span></div>
-        <h3>Agent Harness 与 AI-Native 研发基础设施</h3>
-        <p class="project-scope">推动 Harness 能力融入团队交付流程，从 PRD 对抗评审到代码测试和 PR 提交，<strong>团队研发交付效率提升近 20%</strong>。</p>
-        <details>
-          <summary>查看知识沉淀与 CLI 分发</summary>
-          <div class="project-context">
-            <div><h4>知识与技能沉淀</h4><p>将业务/技术知识库、工程规约接入统一 Agent 入口，沉淀需求意图提炼、工程规范应用、项目知识提取三类 skill，配套需求、规格、实施计划、评审和复盘模板。</p></div>
-            <div><h4>CLI 分发与版本治理</h4><p>支持面向 Claude Code、ZCode、Codex 按需安装和升级 skill。通过版本锁定和内容校验发现资产缺失或变更，保留各项目的本地约定。</p></div>
-          </div>
         </details>
       </article>
       <article id="payments" class="project">
