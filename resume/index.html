@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <meta name="theme-color" content="#0d1724">
-  <meta name="description" content="DanielZhang 的 AI 应用研发与架构简历，涵盖京东开店与商品拓供 Agent、Agent Harness 和本地生活平台架构。">
+  <meta name="description" content="DanielZhang 的 AI应用研发与平台架构简历，涵盖京东开店与商品拓供 Agent、Agent Harness 和本地生活平台架构。">
   <title>个人简历 | DanielZhang</title>
   <link rel="stylesheet" href="../site.css">
   <link rel="stylesheet" href="../projects.css">
@@ -31,8 +31,8 @@
       <img class="profile-avatar about-avatar" src="../assets/daniel-avatar-02.jpg" alt="DanielZhang 的插画头像" width="640" height="640" decoding="async">
       <div>
         <h1 id="resume-title">个人简历</h1>
-        <p><strong>求职方向｜AI 应用研发与架构</strong></p>
-        <p>我是 DanielZhang，京东本地生活架构师。我参与开店与商品拓供 Agent 的研发与架构设计，让 Agent 从门店截图提取信息，调用平台 API 建店、建品。我也主导团队 Agent Harness 建设，把业务知识和工程规范接入需求评审、开发和测试。此前主导过本地生活商品平台建设，并从零建设了日调用量达百亿级的位置服务平台。</p>
+        <p><strong>求职方向｜AI应用研发与平台架构</strong></p>
+        <p>我是 DanielZhang，京东本地生活架构师。我参与本地生活拓供 Agent 的研发与架构设计，支持从图片建店、建品和竞对商品比价。我也主导团队 Agent Harness 建设，让承担不同专家角色的 Agent 参与从需求评审到部署上线的研发流程。此前主导过本地生活商品平台建设，并从零建设了日调用量达百亿级的位置服务平台。</p>
         <div class="resume-links" id="resume">
           <a class="button" href="#ai-projects">AI 项目经历</a>
           <button class="button" id="print" type="button" hidden>打印 / 存为 PDF</button>
@@ -52,23 +52,23 @@
         </thead>
         <tbody>
           <tr>
-            <th scope="row"><a href="#store-agent">业务 Agent 研发</a></th>
-            <td>将截图识别结果作为工具调用的输入，复用门店和商品 API 完成开店与发品</td>
-            <td>较 BD 人工拓供耗时<strong>缩短约 40%</strong></td>
+            <th scope="row"><a href="#store-agent">业务 Agent 研发与架构</a></th>
+            <td>参与京东本地生活拓供 Agent 设计：从门头照、商品详情页提取信息，匹配库内记录，识别建店或建品意图并调用平台 API。支持竞对商品比价，识别促销和优惠券，按适用条件计算到手价。</td>
+            <td>相比 BD 人工拓供，<strong>拓供耗时缩短约 40%</strong>。BD 可结合双方标价、竞对优惠条件和到手价判断价差来源。</td>
           </tr>
           <tr>
             <th scope="row"><a href="#ai-native">AI-Native 研发</a></th>
-            <td>主导团队 Agent Harness 建设，将 Agent 接入需求评审、开发和测试</td>
+            <td>主导团队 Agent Harness 建设，为承担不同专家角色的 Agent 接入业务知识、工程规范、质量门禁和交付工具。通过 CLI 跨项目分发可复用技能，支持需求评审、开发、测试和部署上线。</td>
             <td>团队研发交付效率提升<strong>近 20%</strong></td>
           </tr>
           <tr>
             <th scope="row"><a href="#commerce">业务平台架构</a></th>
-            <td>主导本地生活商品平台建设，统一实物与服务商品模型</td>
+            <td>主导本地生活商品平台架构规划，统一实物与服务商品模型，推进商品读服务统一及发品规则与商品中台对齐。</td>
             <td>发品成功率 <strong>76% → 98%+</strong></td>
           </tr>
           <tr>
-            <th scope="row"><a href="#lbs">LBS 平台架构</a></th>
-            <td>从零建设 LBS 平台，将空间计算和位置数据做成可复用服务</td>
+            <th scope="row"><a href="#lbs">大规模位置服务架构</a></th>
+            <td>从零建设 LBS 平台，将空间计算、地图和位置数据封装为可复用服务，支撑支付、搜索和营销等场景。</td>
             <td>面向消费者的 LBS 服务日调用达<strong>百亿级</strong></td>
           </tr>
         </tbody>
@@ -80,19 +80,20 @@
       <article id="store-agent" class="project featured">
         <div class="project-meta"><span>京东集团 · 本地生活</span><span>业务 Agent / 平台 API 集成</span></div>
         <h3>AI 开店与商品拓供 Agent</h3>
-        <p class="project-scope">参与拓供 Agent 的研发与架构设计，将 App 门店详情截图转为门店和商品记录。与业务拓展人员（BD）人工拓供相比，<strong>拓供耗时缩短约 40%</strong>。</p>
+        <p class="project-scope">参与面向商家和业务拓展人员（BD）的拓供 Agent 研发与架构设计。商家或 BD 上传门头照、商品详情页后，可完成建店、建品及竞对比价。与 BD 人工拓供相比，<strong>拓供耗时缩短约 40%</strong>。</p>
         <details>
-          <summary>查看从截图到建店、建品的流程</summary>
-          <div class="project-context">
-            <div><h4>识别门店与商品信息</h4><p>串联截图上传与图片识别，从门店详情图中提取门店和商品信息，作为后续工具调用的输入。</p></div>
-            <div><h4>调用业务系统</h4><p>Agent 通过工具调用复用门店平台和商品平台已有的 API，分别创建门店与商品，完成业务数据写入。</p></div>
+          <summary>查看门店与商品匹配、操作意图及竞对比价</summary>
+          <div class="project-columns">
+            <div><h4>门店与商品匹配</h4><p>将图片识别结果转为结构化字段，由 Agent 对照库内记录，判断门店或商品是否已存在、信息是否一致。固定字段匹配容易误判，逐条人工核对耗时，因此将需要结合图片内容理解的匹配交给 Agent。</p></div>
+            <div><h4>操作意图与业务执行</h4><p>Agent 判断上传者要建店还是建品，将结构化信息作为工具参数，调用对应的平台 API。门店和商品平台负责创建记录。</p></div>
+            <div><h4>竞对比价与营销分析</h4><p>对比本方与竞对商品价格，识别竞对的促销、优惠券及适用条件，计算到手价。BD 可结合价差、活动类型和优惠条件判断价差来源。</p></div>
           </div>
         </details>
       </article>
       <article id="ai-native" class="project">
         <div class="project-meta"><span>京东集团 · 研发基础设施建设</span><span>AI-Native / 工程治理</span></div>
         <h3>Agent Harness 与 AI-Native 研发基础设施</h3>
-        <p class="project-scope">主导团队 Agent Harness 建设，将知识库、工程规范和可复用技能接入 Agent，用于需求评审、代码测试和 PR 提交。<strong>团队研发交付效率提升近 20%</strong>。</p>
+        <p class="project-scope">主导团队 Agent Harness 建设，为承担不同专家角色的 Agent 接入业务知识、工程规范、质量门禁和交付工具，通过 CLI 向各项目分发可复用技能，覆盖需求评审、开发、测试和部署上线。<strong>团队研发交付效率提升近 20%</strong>。</p>
         <details>
           <summary>查看知识沉淀与 CLI 分发</summary>
           <div class="project-context">
@@ -109,9 +110,9 @@
         <article>
           <h3>京东集团</h3>
           <p>2023.07.03 — 至今 · 本地生活部门 C2 级架构师 P9</p>
-          <p>参与京东本地生活拓供 Agent 的研发与架构设计，负责将图片识别和平台 API 接入建店、建品流程。</p>
+          <p>参与京东本地生活拓供 Agent 的研发与架构设计，将图片识别、库内记录匹配和平台 API 接入建店、建品流程，并支持竞对比价和营销活动分析。</p>
           <p>担任本地生活平台化架构一号位，主导商品与 LBS 平台化建设，参与门店与营销平台化建设。以领域驱动设计支撑多业态的共性能力复用与差异化扩展。</p>
-          <p>主导团队的 AI-Native 研发实践，在需求评审、代码实现、测试和提交 PR 的过程中复用知识库、工程规约和交付技能，并联动 Multica 协同工作台。</p>
+          <p>主导团队的 AI-Native 研发实践，通过 CLI 跨项目分发专家 Agent 使用的技能，联动 Multica 协同工作台，支持从需求评审到部署上线的交付流程。</p>
         </article>
         <article>
           <h3>蚂蚁金服 · 支付宝事业群</h3>
