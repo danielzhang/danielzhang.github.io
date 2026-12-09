@@ -32,7 +32,7 @@
       <div>
         <h1 id="resume-title">个人简历</h1>
         <p><strong>求职方向｜AI应用研发与平台架构</strong></p>
-        <p>我是 DanielZhang，京东本地生活架构师。我主导覆盖本地生活全部研测团队的 Agent Harness 建设，以通用 Skill 和资源、规则扩展机制支撑专家 Agent，通过 Multica 协同完成从需求评审到部署上线的交付。我也参与本地生活拓供 Agent 的研发与架构设计，支持从图片建店、建品和竞对商品比价。此前主导过本地生活商品平台建设，并从零建设了日调用量达百亿级的位置服务平台。</p>
+        <p>我是 DanielZhang，京东本地生活架构师。我主导本地生活 C2 级 Agent Harness 建设，覆盖全部研测团队，以通用 Skill 和资源、规则扩展机制支撑专家 Agent，通过 Multica 协同完成从需求评审到部署上线的交付。我也参与本地生活拓供 Agent 的研发与架构设计，支持从图片建店、建品和竞对商品比价。此前主导过本地生活商品平台建设，并从零建设了日调用量达百亿级的位置服务平台。</p>
         <div class="resume-links" id="resume">
           <a class="button" href="#ai-projects">AI 项目经历</a>
           <button class="button" id="print" type="button" hidden>打印 / 存为 PDF</button>
@@ -53,8 +53,8 @@
         <tbody>
           <tr>
             <th scope="row"><a href="#ai-native">AI-Native 研发</a></th>
-            <td>主导覆盖本地生活全部研测团队的 Agent Harness 建设，以通用 Skill 为基础，支持业务知识、门禁规则、工程规约和 ADR 等资源扩展。定义专家 Agent，接入交付工具，通过 CLI 分发技能，联动 Multica 进行 SDLC 协同交付。</td>
-            <td>团队研发交付效率提升<strong>近 20%</strong></td>
+            <td>主导本地生活 C2 级 Agent Harness 建设，为各业务域提供通用 Skill 与资源、规则扩展机制。划分 MUST 级约束和可按条件调整的规约，围绕 TRD 与代码审查门禁持续优化，联动 Multica 开展 SDLC 协同交付。</td>
+            <td>基于端到端交付耗时统计，估算团队研发交付效率提升<strong>近 20%</strong></td>
           </tr>
           <tr>
             <th scope="row"><a href="#store-agent">业务 Agent 研发与架构</a></th>
@@ -81,7 +81,7 @@
         <article>
           <h3>京东集团</h3>
           <p>2023.07.03 — 至今 · 本地生活部门 C2 级架构师 P9</p>
-          <p>主导覆盖商品、营销、订单、秒送前台等全部本地生活研测团队的 Agent Harness 建设，以通用 Skill 和资源、规则扩展支撑专家 Agent，通过 CLI 跨项目分发，联动 Multica 开展 SDLC 协同交付。</p>
+          <p>主导本地生活 C2 级 Agent Harness 建设，覆盖商品、营销、订单、秒送前台等全部研测团队。制定统一约束和业务域扩展边界，推进 TRD 设计与代码审查门禁建设，通过 CLI 分发专家 Agent 使用的技能，联动 Multica 开展 SDLC 协同交付。</p>
           <p>参与京东本地生活拓供 Agent 的研发与架构设计，由 Agent 识别操作意图，通过业务规则完成同品识别，复用平台 API 建店、建品，并支持竞对比价和营销活动分析。</p>
           <p>担任本地生活平台化架构一号位，主导商品与 LBS 平台化建设，参与门店与营销平台化建设。以领域驱动设计支撑多业态的共性能力复用与差异化扩展。</p>
         </article>
@@ -114,11 +114,13 @@
       <article id="ai-native" class="project featured">
         <div class="project-meta"><span>京东集团 · 研发基础设施建设</span><span>AI-Native / 工程治理</span></div>
         <h3>Agent Harness 与 AI-Native 研发基础设施</h3>
-        <p class="project-scope">主导本地生活 Agent Harness 建设，覆盖商品、营销、订单、秒送前台等全部研测团队。以通用 Skill 和资源、规则扩展机制支撑不同专家角色的 Agent，联动 Multica 开展 SDLC 协同交付。<strong>团队研发交付效率提升近 20%</strong>。</p>
+        <p class="project-scope">主导本地生活 C2 级 Agent Harness 建设，覆盖商品、营销、订单、秒送前台等全部研测团队，支持各业务域在统一基础上增强。联动 Multica 开展 SDLC 协同交付，基于端到端交付耗时统计，<strong>估算团队研发交付效率提升近 20%</strong>。</p>
         <details>
-          <summary>查看通用架构、专家角色与跨团队交付</summary>
+          <summary>查看 C2 级架构、扩展治理与质量门禁</summary>
           <div class="project-context">
-            <div><h4>通用能力与项目扩展</h4><p>以通用 Skill 提供基础能力，在其上提供资源与规则扩展机制，支持各团队接入质量门禁规则、工程规约和架构决策记录（ADR），复用公共能力并适配项目约定。</p></div>
+            <div><h4>通用能力与项目扩展</h4><p>以通用 Skill 提供基础能力，在其上提供资源与规则扩展机制，支持各业务域接入质量门禁规则、工程规约和架构决策记录（ADR）。在 C2 层面划分统一约束与可扩展能力，MUST 级规约必须遵守，满足约定条件的规则可按业务特性调整。</p></div>
+            <div><h4>TRD 与代码审查门禁</h4><p>围绕技术方案（TRD）设计门禁和代码审查门禁持续优化 Harness，按业务域跟踪一次通过率。结合知识库建设情况和工程规约覆盖度识别改进方向，优化门禁反馈的可读性、问题定位和代码高亮，帮助研发人员理解并完成修改。</p></div>
+            <div><h4>质量运行基线</h4><p>各业务域 TRD 一次通过率大多为 50%–80%，代码审查一次通过率约 50%。实践中观察到通过率与知识库建设情况、工程规约覆盖度密切相关，以此作为持续改进的参考。</p></div>
             <div><h4>专家 Agent 与协同交付</h4><p>定义承担不同专家角色的 Agent，接入交付工具，联动 Multica 人机协同产品开展需求评审、开发、测试及部署上线，持续推进交付自动化。</p></div>
             <div><h4>知识与技能沉淀</h4><p>将业务/技术知识库、工程规约接入统一 Agent 入口，沉淀需求意图提炼、工程规范应用、项目知识提取三类 skill，配套需求、规格、实施计划、评审和复盘模板。</p></div>
             <div><h4>CLI 分发与版本治理</h4><p>支持面向 Claude Code、ZCode、Codex 按需安装和升级 skill。通过版本锁定和内容校验发现资产缺失或变更，保留各项目的本地约定。</p></div>
