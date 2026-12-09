@@ -75,38 +75,6 @@
       </table>
     </section>
 
-    <section class="content-section" id="ai-projects" aria-labelledby="ai-projects-title">
-      <h2 id="ai-projects-title">AI 项目经历</h2>
-      <article id="ai-native" class="project featured">
-        <div class="project-meta"><span>京东集团 · 研发基础设施建设</span><span>AI-Native / 工程治理</span></div>
-        <h3>Agent Harness 与 AI-Native 研发基础设施</h3>
-        <p class="project-scope">主导本地生活 Agent Harness 建设，覆盖商品、营销、订单、秒送前台等全部研测团队。以通用 Skill 和资源、规则扩展机制支撑不同专家角色的 Agent，联动 Multica 开展 SDLC 协同交付。<strong>团队研发交付效率提升近 20%</strong>。</p>
-        <details>
-          <summary>查看通用架构、专家角色与跨团队交付</summary>
-          <div class="project-context">
-            <div><h4>通用能力与项目扩展</h4><p>以通用 Skill 提供基础能力，在其上提供资源与规则扩展机制，支持各团队接入质量门禁规则、工程规约和架构决策记录（ADR），复用公共能力并适配项目约定。</p></div>
-            <div><h4>专家 Agent 与协同交付</h4><p>定义承担不同专家角色的 Agent，接入交付工具，联动 Multica 人机协同产品开展需求评审、开发、测试及部署上线，持续推进交付自动化。</p></div>
-            <div><h4>知识与技能沉淀</h4><p>将业务/技术知识库、工程规约接入统一 Agent 入口，沉淀需求意图提炼、工程规范应用、项目知识提取三类 skill，配套需求、规格、实施计划、评审和复盘模板。</p></div>
-            <div><h4>CLI 分发与版本治理</h4><p>支持面向 Claude Code、ZCode、Codex 按需安装和升级 skill。通过版本锁定和内容校验发现资产缺失或变更，保留各项目的本地约定。</p></div>
-          </div>
-        </details>
-      </article>
-      <article id="store-agent" class="project">
-        <div class="project-meta"><span>京东集团 · 本地生活</span><span>业务 Agent / 平台 API 集成</span></div>
-        <h3>AI 开店与商品拓供 Agent</h3>
-        <p class="project-scope">参与面向商家和业务拓展人员（BD）的拓供 Agent 研发与架构设计。商家或 BD 上传门头照、商品详情页后，可完成建店、建品及竞对比价。与 BD 人工拓供相比，<strong>拓供耗时缩短约 40%</strong>。</p>
-        <details>
-          <summary>查看同品识别、意图判断与失败处理</summary>
-          <div class="project-context">
-            <div><h4>图片结构化与同品识别</h4><p>从门头照、商品详情页提取结构化信息，对照已有数据库进行一致性与存在性判断。同品识别使用业务规则。</p></div>
-            <div><h4>操作意图与业务执行</h4><p>Agent 判断上传者要建店还是建品，将结构化信息作为工具参数，调用对应的平台 API。门店和商品平台负责创建记录。</p></div>
-            <div><h4>部分失败处理</h4><p>建店与建品允许部分成功。建店成功、建品失败时，保留已创建的门店，丢弃建品失败的数据。</p></div>
-            <div><h4>竞对比价与营销分析</h4><p>对比本方与竞对商品价格，识别竞对的促销、优惠券及适用条件，计算到手价。BD 可结合价差、活动类型和优惠条件判断价差来源。</p></div>
-          </div>
-        </details>
-      </article>
-    </section>
-
     <section class="content-section" id="experience" aria-labelledby="experience-title">
       <h2 id="experience-title">职业经历</h2>
       <div class="resume-timeline">
@@ -139,6 +107,38 @@
           <p>2008.04 — 2009.10 · 软件开发工程师</p>
         </article>
       </div>
+    </section>
+
+    <section class="content-section" id="ai-projects" aria-labelledby="ai-projects-title">
+      <h2 id="ai-projects-title">AI 项目经历</h2>
+      <article id="ai-native" class="project featured">
+        <div class="project-meta"><span>京东集团 · 研发基础设施建设</span><span>AI-Native / 工程治理</span></div>
+        <h3>Agent Harness 与 AI-Native 研发基础设施</h3>
+        <p class="project-scope">主导本地生活 Agent Harness 建设，覆盖商品、营销、订单、秒送前台等全部研测团队。以通用 Skill 和资源、规则扩展机制支撑不同专家角色的 Agent，联动 Multica 开展 SDLC 协同交付。<strong>团队研发交付效率提升近 20%</strong>。</p>
+        <details>
+          <summary>查看通用架构、专家角色与跨团队交付</summary>
+          <div class="project-context">
+            <div><h4>通用能力与项目扩展</h4><p>以通用 Skill 提供基础能力，在其上提供资源与规则扩展机制，支持各团队接入质量门禁规则、工程规约和架构决策记录（ADR），复用公共能力并适配项目约定。</p></div>
+            <div><h4>专家 Agent 与协同交付</h4><p>定义承担不同专家角色的 Agent，接入交付工具，联动 Multica 人机协同产品开展需求评审、开发、测试及部署上线，持续推进交付自动化。</p></div>
+            <div><h4>知识与技能沉淀</h4><p>将业务/技术知识库、工程规约接入统一 Agent 入口，沉淀需求意图提炼、工程规范应用、项目知识提取三类 skill，配套需求、规格、实施计划、评审和复盘模板。</p></div>
+            <div><h4>CLI 分发与版本治理</h4><p>支持面向 Claude Code、ZCode、Codex 按需安装和升级 skill。通过版本锁定和内容校验发现资产缺失或变更，保留各项目的本地约定。</p></div>
+          </div>
+        </details>
+      </article>
+      <article id="store-agent" class="project">
+        <div class="project-meta"><span>京东集团 · 本地生活</span><span>业务 Agent / 平台 API 集成</span></div>
+        <h3>AI 开店与商品拓供 Agent</h3>
+        <p class="project-scope">参与面向商家和业务拓展人员（BD）的拓供 Agent 研发与架构设计。商家或 BD 上传门头照、商品详情页后，可完成建店、建品及竞对比价。与 BD 人工拓供相比，<strong>拓供耗时缩短约 40%</strong>。</p>
+        <details>
+          <summary>查看同品识别、意图判断与失败处理</summary>
+          <div class="project-context">
+            <div><h4>图片结构化与同品识别</h4><p>从门头照、商品详情页提取结构化信息，对照已有数据库进行一致性与存在性判断。同品识别使用业务规则。</p></div>
+            <div><h4>操作意图与业务执行</h4><p>Agent 判断上传者要建店还是建品，将结构化信息作为工具参数，调用对应的平台 API。门店和商品平台负责创建记录。</p></div>
+            <div><h4>部分失败处理</h4><p>建店与建品允许部分成功。建店成功、建品失败时，保留已创建的门店，丢弃建品失败的数据。</p></div>
+            <div><h4>竞对比价与营销分析</h4><p>对比本方与竞对商品价格，识别竞对的促销、优惠券及适用条件，计算到手价。BD 可结合价差、活动类型和优惠条件判断价差来源。</p></div>
+          </div>
+        </details>
+      </article>
     </section>
 
     <section class="content-section" id="projects" aria-labelledby="projects-title">
