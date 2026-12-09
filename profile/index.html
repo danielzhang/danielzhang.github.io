@@ -1,0 +1,56 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#0d1724">
+  <meta name="description" content="认识 DanielZhang。从 Agent Harness、业务 Agent 和商品平台三个架构决策，了解我的实践与职业方向。">
+  <title>认识 DanielZhang</title>
+  <link rel="stylesheet" href="./profile.css">
+  <script src="./profile.js" defer></script>
+</head>
+<body>
+  <a class="skip" href="#main">跳到正文</a>
+  <header class="shell">
+    <a class="signature" href="../" aria-label="DanielZhang 首页"><img src="../assets/daniel-signature.svg" alt="DanielZhang" width="518" height="126"></a>
+    <nav aria-label="个人介绍导航"><a href="../resume/">完整履历</a><a href="mailto:56098148@qq.com">联系我</a></nav>
+  </header>
+  <main id="main" class="shell">
+    <section class="hero" aria-labelledby="intro-title">
+      <div class="hero-copy">
+        <p class="intro">我是 DanielZhang</p>
+        <h1 id="intro-title">建设人与 Agent<br>协同交付的<br>研发体系。</h1>
+        <p class="bio">主导覆盖本地生活全部研测团队的 Agent Harness，参与业务 Agent 落地。此前建设过百亿级位置服务和多业态商品平台。</p>
+        <p class="direction">期待的机会 <span>AI 应用研发与平台架构</span></p>
+      </div>
+      <div class="explorer">
+        <div class="choices" aria-label="选择架构案例">
+          <button type="button" data-scene="harness" aria-pressed="true">团队共用 Agent</button>
+          <button type="button" data-scene="agent" aria-pressed="false">Agent 如何判断</button>
+          <button type="button" data-scene="platform" aria-pressed="false">平台统一到哪里</button>
+        </div>
+        <section class="canvas" aria-labelledby="scene-title">
+          <div class="canvas-heading"><h2 id="scene-title">多个团队如何共用 Agent？</h2><p>项目架构示意</p></div>
+          <div class="graph" id="graph" aria-label="可点击节点查看架构决策">
+            <svg class="connections" viewBox="0 0 600 320" preserveAspectRatio="none" aria-hidden="true"><path id="wire" d="M300 64 V118 M300 158 V210 H100 V250 M300 210 V250 M300 210 H500 V250"/><path id="active-wire"/></svg>
+            <button class="node" type="button" style="--x:50%;--y:13%" aria-pressed="true">通用 Skill</button>
+            <button class="node" type="button" style="--x:50%;--y:43%" aria-pressed="false">专家 Agent</button>
+            <button class="node" type="button" style="--x:17%;--y:83%" aria-pressed="false">商品</button>
+            <button class="node" type="button" style="--x:50%;--y:83%" aria-pressed="false">营销与订单</button>
+            <button class="node" type="button" style="--x:83%;--y:83%" aria-pressed="false">秒送前台</button>
+          </div>
+          <div class="decision" aria-live="polite" aria-atomic="true"><h3 id="decision-title">统一基础，按业务增强</h3><p id="decision-text">以通用 Skill 提供基础能力，允许各业务域扩展资源和规则。MUST 级规约统一遵守，满足约定条件的规则可按业务调整。</p></div>
+          <p class="hint">点击节点，了解我的取舍</p>
+        </section>
+        <div class="evidence"><p id="evidence-text">联动 Multica 开展人机协同交付。根据端到端交付耗时统计，估算团队研发交付效率提升近 20%。</p><a id="project-link" href="../resume/#ai-native">查看项目经历</a></div>
+        <noscript><p>启用 JavaScript 可切换案例。<a href="../resume/#ai-projects">阅读完整项目经历</a></p></noscript>
+      </div>
+    </section>
+    <section class="perspective" aria-label="经验与职业方向">
+      <div><h2>我带来的经验</h2><p>从百亿级服务到业务平台，再到 Agent Harness，我持续在做同一类判断——什么应该统一，什么应该留给业务扩展，以及如何推动多个团队共同使用。</p></div>
+      <div><h2>我想继续做的事</h2><p>建设 AI 应用和 Agent 通用基础设施，也探索它们会怎样改变团队的分工、技能和交付方式。</p><a class="contact" href="mailto:56098148@qq.com">从一个具体问题聊起</a></div>
+    </section>
+  </main>
+  <footer class="shell"><span>DanielZhang</span><a href="../about/">关于我</a><a href="../resume/">查看完整履历</a></footer>
+</body>
+</html>
